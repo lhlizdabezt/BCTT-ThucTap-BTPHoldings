@@ -1,4 +1,6 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BTP Holdings engineering internship report</title>
+  <desc id="desc">Line-free evidence banner for the 400-hour QC and warranty-service internship report.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0f172a"/>
@@ -14,14 +16,6 @@
     </filter>
   </defs>
   <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
-  <g opacity="0.22">
-    <path d="M-50 245 C180 160 325 305 560 205 C800 105 960 160 1260 55" stroke="#ffffff" stroke-width="18" stroke-linecap="round">
-      <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M-50 245 C180 160 325 305 560 205 C800 105 960 160 1260 55;M-50 210 C190 290 330 135 560 205 C790 275 980 120 1260 95;M-50 245 C180 160 325 305 560 205 C800 105 960 160 1260 55"/>
-    </path>
-    <path d="M-40 95 C170 190 350 50 570 145 C805 245 980 80 1240 185" stroke="#f8fafc" stroke-width="8" stroke-linecap="round">
-      <animate attributeName="d" dur="12s" repeatCount="indefinite" values="M-40 95 C170 190 350 50 570 145 C805 245 980 80 1240 185;M-40 130 C190 40 350 210 570 145 C805 80 990 245 1240 150;M-40 95 C170 190 350 50 570 145 C805 245 980 80 1240 185"/>
-    </path>
-  </g>
   <g filter="url(#soft)">
     <rect x="52" y="54" width="1096" height="212" rx="24" fill="url(#card)" opacity="0.96"/>
     <rect x="52" y="54" width="1096" height="212" rx="24" stroke="#ffffff" stroke-opacity="0.7"/>
@@ -34,7 +28,7 @@
     <rect x="286" y="188" width="210" height="44" rx="14" fill="#2563eb"/>
     <text x="318" y="216" fill="#ffffff" font-size="18">Typst Source + PDF</text>
     <rect x="514" y="188" width="210" height="44" rx="14" fill="#d95319"/>
-    <text x="547" y="216" fill="#ffffff" font-size="18">Renamed Assets</text>
+    <text x="547" y="216" fill="#ffffff" font-size="18">Curated Images</text>
     <rect x="742" y="188" width="216" height="44" rx="14" fill="#334155"/>
     <text x="774" y="216" fill="#ffffff" font-size="18">Engineering Evidence</text>
   </g>

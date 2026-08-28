@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">BTP Holdings Internship Report Portfolio Wrapper</title>
-  <desc id="desc">English reviewer card for BTP Holdings Internship Report Portfolio Wrapper.</desc>
+  <title id="title">BTP Holdings Engineering Internship</title>
+  <desc id="desc">Reviewer card for a 400-hour quality-control and warranty-service internship.</desc>
   <defs>
     <style>
       .panel { fill: #ffffff; opacity: 0.94; }
@@ -21,9 +21,9 @@
   <rect class="mark" x="910" y="205" width="165" height="54" rx="10"/>
   <rect class="panel" x="44" y="36" width="820" height="288" rx="10"/>
   <text class="label" x="70" y="78">LHLIZDABEZT ENGINEERING PORTFOLIO</text>
-  <text class="title" x="70" y="125"><tspan x="70" dy="0">BTP Holdings Internship Report</tspan><tspan x="70" dy="38">Portfolio Wrapper</tspan></text>
-  <text class="body" x="70" y="220"><tspan x="70" dy="0">QC documentation, service workflow, and public internship</tspan><tspan x="70" dy="25">evidence.</tspan></text>
+  <text class="title" x="70" y="125"><tspan x="70" dy="0">BTP Holdings Engineering Internship</tspan><tspan x="70" dy="38">QC and Warranty-Service Evidence</tspan></text>
+  <text class="body" x="70" y="220"><tspan x="70" dy="0">A 400-hour faculty report with appliance, PCB, and service</tspan><tspan x="70" dy="25">observations.</tspan></text>
   <g class="chip" style="animation-delay:0.00s"><rect x="70" y="272" width="175" height="34" rx="8"/><text x="86" y="295">internship-report</text></g> <g class="chip" style="animation-delay:0.16s"><rect x="259" y="272" width="157" height="34" rx="8"/><text x="275" y="295">quality-control</text></g> <g class="chip" style="animation-delay:0.32s"><rect x="430" y="272" width="166" height="34" rx="8"/><text x="446" y="295">warranty-service</text></g> <g class="chip" style="animation-delay:0.48s"><rect x="610" y="272" width="175" height="34" rx="8"/><text x="626" y="295">technical-writing</text></g>
-  <text x="920" y="304" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">IEEE style</text>
-  <text x="920" y="330" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500">English reviewer guide</text>
+  <text x="920" y="304" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">400 hours</text>
+  <text x="920" y="330" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500">QC and service evidence</text>
 </svg>
