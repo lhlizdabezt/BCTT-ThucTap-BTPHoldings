@@ -1,4 +1,4 @@
-# v1.1.1 - Evidence and Review Guide
+# v1.1.2 - Compiled Report and Source Package
 
 ## Changes
 
@@ -7,6 +7,7 @@
 - Documented the January 12-April 10, 2026 internship period and the QC, warranty-service, and limited IoT scope.
 - Clarified that the faculty report remains in Vietnamese while public README and SVG labels use US English.
 - Removed duplicate visuals and unsupported style claims.
+- Added the inspected motion summary to the README and packaged the compiled 61-page report with the full tracked source snapshot.
 
 ## Verification
 

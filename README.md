@@ -11,6 +11,10 @@
   <img src="assets/reviewer-card.svg" alt="BTP Holdings internship evidence card" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/btp-report-motion.gif" alt="Animated BTP Holdings internship evidence summary" width="100%" />
+</p>
+
 This repository preserves the faculty report and public evidence from a completed engineering internship at the Southern Branch of BTP Holdings. The work centered on quality-control observation, warranty-service procedures, appliance subsystems, post-repair checks, and limited device-to-application IoT testing.
 
 ## Internship record
@@ -71,6 +75,16 @@ typst compile --root . main.typ BTP-Holdings-Internship-Report.pdf
 ```
 
 The bundled Times fonts are stored under `fonts/`. A successful compile confirms source integrity; it does not independently verify every operational observation recorded during the internship.
+
+## Release Downloads
+
+| Artifact | Purpose |
+|---|---|
+| [Compiled internship report](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/BTP-Holdings-Internship-Report.pdf) | Faculty-format 61-page report |
+| [Source snapshot](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/BCTT-ThucTap-BTPHoldings-source-v1.1.2.zip) | Full tracked report source, curated assets, fonts, and media archive |
+| [Motion summary](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/btp-report-motion.gif) | Concise public evidence overview |
+| [Reviewer card](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/reviewer-card.svg) | Stable English review card |
+| [Portfolio SVG](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/portfolio-motion.svg) | Stable profile embed |
 
 ## Review order
 
