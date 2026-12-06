@@ -22,8 +22,8 @@ This repository preserves the faculty report and public evidence from a complete
 | Field | Verified record |
 |---|---|
 | Student | Luong Hai Long, `22207056` |
-| Program | Electronics and Telecommunications Engineering, VNUHCM-University of Science |
-| Period | January 12-April 10, 2026 |
+| Program | Electronics and Telecommunications Engineering, University of Science, VNUHCM |
+| Period | January 12 to April 10, 2026 |
 | Duration | 400 hours |
 | Technical setting | Quality control, warranty service, consumer-electronics inspection, and introductory IoT checks |
 | Primary deliverable | Faculty-format internship report in Typst |
@@ -52,11 +52,11 @@ This repository preserves the faculty report and public evidence from a complete
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/control_display_module.jpg" alt="Induction-appliance power board and cooling assembly" width="100%" /><br /><sub>Power board, heat sink, fan, and filtering components.</sub></td>
+    <td width="50%"><img src="assets/control_display_module.jpg" alt="Induction-appliance power board with a heat sink, capacitors, and wires" width="100%" /><br /><sub>Heat sink, film capacitors, and wiring on the induction-appliance power board.</sub></td>
     <td width="50%"><img src="assets/connector_module.jpg" alt="PCB solder-side inspection" width="100%" /><br /><sub>Solder-side board inspection and component-layout evidence.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/power_board_close.jpg" alt="AC input filter and protective-earth wiring" width="100%" /><br /><sub>AC input filter, terminals, and protective-earth wiring.</sub></td>
+    <td width="50%"><img src="assets/power_board_close.jpg" alt="AC input-filter board with a toroidal choke and protective-earth lead" width="100%" /><br /><sub>AC input-filter board with a toroidal choke and protective-earth lead.</sub></td>
     <td width="50%"><img src="assets/dishwasher_pump_area.jpg" alt="Induction coil and power-stage inspection" width="100%" /><br /><sub>Induction coil and adjacent power-stage inspection.</sub></td>
   </tr>
   <tr>
@@ -70,11 +70,10 @@ This repository preserves the faculty report and public evidence from a complete
 Install Typst 0.15 or later, then run from the repository root:
 
 ```powershell
-typstyle --check main.typ config.typ src
-typst compile --root . main.typ BTP-Holdings-Internship-Report.pdf
+typst compile --font-path fonts --root . main.typ BTP-Holdings-Internship-Report.pdf
 ```
 
-The bundled Times fonts are stored under `fonts/`. A successful compile confirms source integrity; it does not independently verify every operational observation recorded during the internship.
+Run from the repository root so the report can resolve the bundled Times fonts and figures. The build produces a 61-page PDF. Check the cover and chapter headings before comparing the original internship observations with the published report.
 
 ## Release Downloads
 
