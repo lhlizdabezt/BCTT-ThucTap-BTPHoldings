@@ -8,10 +8,11 @@
       <stop offset="100%" stop-color="#2563eb" />
     </linearGradient>
     <style>
-      .title { font: 800 34px Segoe UI, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0; }
-      .subtitle { font: 650 19px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
-      .chipText { font: 800 15px Segoe UI, Arial, sans-serif; fill: #0f172a; letter-spacing: 0; }
-      .caption { font: 700 16px Segoe UI, Arial, sans-serif; fill: #e2e8f0; letter-spacing: 0; }
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .title { font-size: 34px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-size: 19px; font-weight: 600; fill: #dbeafe; }
+      .chipText { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .caption { font-size: 16px; font-weight: 700; fill: #e2e8f0; }
       .panel { fill: rgba(15,23,42,.54); stroke: rgba(255,255,255,.20); stroke-width: 1.2; }
       .pulse { animation: pulse 3.4s ease-in-out infinite; transform-origin: center; }
       .soft { animation: soft 4.8s ease-in-out infinite; transform-origin: center; }
@@ -20,7 +21,7 @@
     </style>
   </defs>
   <rect width="1200" height="360" rx="26" fill="url(#bg)" />
-  <rect x="38" y="34" width="1124" height="292" rx="22" class="panel" />
+  <rect x="38" y="22" width="1124" height="322" rx="22" class="panel" />
   <text x="72" y="66" class="title">BTP Holdings Engineering Internship</text>
   <text x="72" y="96" class="subtitle">Completed 400-hour internship in quality control and warranty service.</text>
   <text x="72" y="124" class="subtitle">Typst faculty report with a curated public evidence archive.</text>

@@ -67,20 +67,20 @@ This repository preserves the faculty report and public evidence from a complete
 
 ## Build the report
 
-Install Typst 0.15 or later, then run from the repository root:
+Install Typst 0.15 or later and make Times New Roman available to Typst. From the repository root, run:
 
 ```powershell
-typst compile --font-path fonts --root . main.typ BTP-Holdings-Internship-Report.pdf
+typst compile --root . main.typ BTP-Holdings-Internship-Report.pdf
 ```
 
-Run from the repository root so the report can resolve the bundled Times fonts and figures. The build produces a 61-page PDF. Check the cover and chapter headings before comparing the original internship observations with the published report.
+The build produces a 61-page PDF. Check the cover and chapter headings before comparing the internship observations with the published report.
 
 ## Release Downloads
 
 | Artifact | Purpose |
 |---|---|
 | [Compiled internship report](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/BTP-Holdings-Internship-Report.pdf) | Faculty-format 61-page report |
-| [Source snapshot](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/BCTT-ThucTap-BTPHoldings-source-v1.1.2.zip) | Full tracked report source, curated assets, fonts, and media archive |
+| [Report source](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/BTP-Holdings-Internship-Report-Source.zip) | Typst source and figure inputs for the released report. Use a locally installed Times New Roman font. |
 | [Motion summary](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/btp-report-motion.gif) | Concise public evidence overview |
 | [Reviewer card](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/reviewer-card.svg) | Stable English review card |
 | [Portfolio SVG](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/latest/download/portfolio-motion.svg) | Stable profile embed |

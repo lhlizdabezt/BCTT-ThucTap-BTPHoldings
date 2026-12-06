@@ -1,20 +1,7 @@
-# v1.1.2 - Compiled Report and Source Package
+# v1.1.3 - Verified Internship Report Build
 
-## Changes
+The review guide uses captions checked against the appliance photos and records the Typst build and font requirements. The report documents the completed 400-hour quality-control and warranty-service internship from January 12 to April 10, 2026, including supervised connectivity checks.
 
-- Replaced the generic portfolio template with a concise evidence map tied to the 400-hour internship record.
-- Added six inspected repository images with accurate English captions.
-- Documented the January 12-April 10, 2026 internship period and the QC, warranty-service, and limited IoT scope.
-- Clarified that the faculty report remains in Vietnamese while public README and SVG labels use US English.
-- Removed duplicate visuals and unsupported style claims.
-- Added the inspected motion summary to the README and packaged the compiled 61-page report with the full tracked source snapshot.
+The release includes the 61-page Vietnamese faculty report, buildable Typst source and figure inputs, visual summaries, and SHA-256 checksums. The source download uses a locally installed copy of Times New Roman. The original photo archive remains referenced in the repository.
 
-## Verification
-
-- README local links and image references were checked against tracked files.
-- Typst source was compiled from `main.typ` with the repository root set explicitly.
-- SVG text was checked for ASCII safety, clipping, and connector-line interference.
-
-## Boundary
-
-This release documents student internship evidence. It does not claim ownership of BTP Holdings products, confidential processes, or production engineering decisions.
+The [v1.1.2 archive](https://github.com/lhlizdabezt/BCTT-ThucTap-BTPHoldings/releases/tag/v1.1.2) records the previous release.

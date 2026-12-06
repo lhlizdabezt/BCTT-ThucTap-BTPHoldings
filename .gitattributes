@@ -13,3 +13,6 @@
 *.pdf binary
 *.pptx binary
 *.docx binary
+
+/fonts export-ignore
+/media-archive export-ignore
